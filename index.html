@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flore Amore | Florería Lujosa y Accesible</title>
+    <!-- GOOGLE FONTS -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <!-- ICONOS -->
+    <link rel="stylesheet" href="https://cdn-uicons.flaticon.com/uicons-regular-rounded/css/uicons-regular-rounded.css">
+    <link rel="stylesheet" href="https://cdn-uicons.flaticon.com/uicons-solid-straight/css/uicons-solid-straight.css">
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- SWIPER -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <!-- CSS -->
+    <link rel="stylesheet" href="estilos_maquetacion.css">
+    <!-- FAVICON -->
+    <link rel="icon" type="image/png" href="img/logo-flor.png">
+</head>
+<body>
+    <!-- HEADER -->
+    <header>
+        <div class="container">
+            <!-- LOGO -->
+            <div class="logo">
+                <a href="index.html">
+                    <img src="img/logo-flor.jpg" alt="Flore Amore">
+                </a>
+            </div>
+            <!-- MENÚ -->
+            <nav>
+                <ul class="nav-menu">
+                    <li>
+                        <a href="index.html">
+                            <i class="fi fi-rr-home"></i>
+                            Inicio
+                        </a>
+                    </li>
+                    <li class="dropdown">
+                        <a href="#">
+                            <i class="fi fi-rr-flower"></i>
+                            Productos ▾
+                        </a>
+                        <ul class="dropdown-content">
+                            <li><a href="#">Ramos Premium</a></li>
+                            <li><a href="#">Arreglos Florales</a></li>
+                            <li><a href="#">Plantas Decorativas</a></li>
+                            <li><a href="#">Flores Eternas</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="#">
+                            <i class="fi fi-rr-tags"></i>
+                            Promociones
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#">
+                            <i class="fi fi-rr-phone-call"></i>
+                            Contacto
+                        </a>
+                    </li>
+                    <li>
+                        <a href="login.html" class="btn-login">
+                            <i class="fi fi-rr-user"></i>
+                            Login
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- BANNER -->
+    <div class="swiper mainBanner">
+        <div class="swiper-wrapper">
+            <div class="swiper-slide">
+                <a href="#" class="banner-link">
+                    <img src="banner/flor1.jpg" alt="Ramos de Lujo">
+                </a>
+            </div>
+            <div class="swiper-slide">
+                <a href="#" class="banner-link">
+                    <img src="banner/flor2.jpg" alt="Arreglos Especiales">
+                </a>
+            </div>
+            <div class="swiper-slide">
+                <a href="#" class="banner-link">
+                    <img src="banner/flor3.jpg" alt="Flores para Toda Ocasion">
+                </a>
+            </div>
+        </div>
+        <div class="swiper-button-next"></div>
+        <div class="swiper-button-prev"></div>
+        <div class="swiper-pagination"></div>
+    </div>
+
+    <!-- CONTENIDO -->
+    <main class="container" style="padding: 100px 0;">
+        <h1 style="font-size: 3.2rem; margin-bottom: 20px; color: #e91e63;">
+            Flore Amore
+        </h1>
+        <p style="font-size: 1.25rem; max-width: 700px; margin-bottom: 50px; line-height: 1.6;">
+            Flores frescas, arreglos elegantes y detalles llenos de amor.<br>
+            <strong>Lujo que cabe en tu presupuesto.</strong>
+        </p>
+
+        <!-- SECCIÓN PRODUCTOS -->
+        <section class="seccion-info">
+            <h2 class="titulo-seccion">Productos Destacados</h2>
+            <div class="contenedor-dos">
+                <!-- PRODUCTO 1 -->
+                <div class="cuadro cuadro-grande">
+                    <div class="imagen-placeholder">
+                        <img src="img/ramos-premium.jpg" alt="Ramos Premium">
+                    </div>
+                    <h3>Ramos Premium</h3>
+                    <p>Rosas, liliums y flores exóticas seleccionadas con el mayor cuidado.</p>
+                    <a href="#" class="leer-mas">Ver más</a>
+                </div>
+                <!-- PRODUCTO 2 -->
+                <div class="cuadro cuadro-grande">
+                    <div class="imagen-placeholder">
+                        <img src="img/arreglos.jpg" alt="Arreglos Florales">
+                    </div>
+                    <h3>Arreglos Florales</h3>
+                    <p>Perfectos para aniversarios, cumpleaños y momentos especiales.</p>
+                    <a href="#" class="leer-mas">Ver más</a>
+                </div>
+            </div>
+
+            <!-- PROMOCIONES -->
+            <h2 class="titulo-seccion">Promociones y Novedades</h2>
+            <div class="contenedor-tres">
+                <div class="cuadro cuadro-pequeno">
+                    <div class="media-container">
+                        <img src="img/promo-rosas.jpg" alt="Promo Rosas">
+                    </div>
+                    <h4>Promo Especial</h4>
+                    <p>12 rosas rojas + jarrón por solo $599</p>
+                </div>
+                <div class="cuadro cuadro-pequeno">
+                    <div class="media-container">
+                        <video controls>
+                            <source src="img/video-flores.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                    <h4>Nuevas Llegadas</h4>
+                    <p>Descubre nuestras flores de temporada</p>
+                </div>
+                <div class="cuadro cuadro-pequeno">
+                    <div class="media-container">
+                        <img src="img/plantas.jpg" alt="Plantas">
+                    </div>
+                    <h4>Plantas Decorativas</h4>
+                    <p>Verdes que embellecen tu hogar</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>Contacto</h4>
+                    <p>📍 Av. Central 404, Villahermosa</p>
+                    <p>📞 +52 993 123 4567</p>
+                    <p>✉️ hola@floreamore.com</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Ubicación</h4>
+                    <p>Villahermosa, Tabasco</p>
+                    <div class="mapa">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d60715.25331585951!2d-92.9532307!3d17.992534250000002!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85edd796d7420653%3A0xf5607b62558ae894!2sVillahermosa%2C%20Tab.!5e0!3m2!1ses!2smx!4v1779589686326!5m2!1ses!2smx" width="400" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Redes Sociales</h4>
+                    <div class="redes-sociales">
+                        <a href="#"><i class="fab fa-facebook"></i> Facebook</a>
+                        <a href="#"><i class="fab fa-instagram"></i> Instagram</a>
+                        <a href="#"><i class="fab fa-tiktok"></i> TikTok</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2026 Flore Amore. Todos los derechos reservados.
+            </div>
+        </div>
+    </footer>
+
+    <!-- WHATSAPP -->
+    <a href="https://wa.me/529931234567" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="banner.js"></script>
+</body>
+</html>
